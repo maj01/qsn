@@ -600,4 +600,4 @@ const timeTable = {
 "CE": "<strong>الأربـعـــاء:</strong> رياضيات 🧮<br><strong>الخميس:</strong> كـيـمـيــــاء 🧪<br><strong>الأحــــــــــــد:</strong> فـيـزيــاء ⚛️<br><strong>الاثـنـيــن:</strong> إنجليزي 🔠<br><strong>الثـــلاثــاء:</strong> علوم الأرض والفضاء 🪐"
 };
 
-const examSubTitle = "ثانوية قيس بن عاصم الفصل الأول ١٤٤٧";
+const examSubTitle = "ثانوية قيس بن عاصم ١٤٤٨";
